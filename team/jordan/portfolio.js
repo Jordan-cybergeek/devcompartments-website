@@ -51,4 +51,76 @@
     stage.classList.toggle('mobile',mode==='mobile');
     devices.forEach(item => {const active = item===btn; item.classList.toggle('active',active); item.setAttribute('aria-pressed', String(active));});
   }));
+})();/* Personal enquiry form and photography lightbox. */
+(() => {
+  'use strict';
+  const root = document.querySelector('.jp');
+  if (!root) return;
+  const form = root.querySelector('#jp-enquiry-form');
+  const service = root.querySelector('#jp-service');
+  root.querySelectorAll('[data-service-choice]').forEach(link => {
+    link.addEventListener('click', () => {
+      if (service) service.value = link.dataset.serviceChoice;
+    });
+  });
+  const dialog = root.querySelector('#jp-photo-dialog');
+  if (dialog && typeof dialog.showModal === 'function') {
+    const image = dialog.querySelector('#jp-lightbox-image');
+    const title = dialog.querySelector('#jp-lightbox-title');
+    let trigger;
+    root.querySelectorAll('[data-photo]').forEach(link => {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        trigger = link;
+        image.src = link.getAttribute('href');
+        image.alt = link.querySelector('img')?.alt || link.dataset.photo;
+        title.textContent = link.dataset.photo;
+        dialog.showModal();
+        dialog.querySelector('.jp-lightbox-close').focus();
+      });
+    });
+    dialog.querySelector('.jp-lightbox-close').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', e => { if(e.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => trigger?.focus());
+  }
+  if (!form) return;
+  const status = form.querySelector('#jp-form-status');
+  const submit = form.querySelector('button[type="submit"]');
+  const initial = submit.innerHTML;
+  function show(message, type) { status.textContent = message; status.dataset.state = type; }
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (!form.reportValidity() || submit.disabled) return;
+    const data = new FormData(form);
+    if (data.get('botcheck')) { show('Please refresh the page and try again.', 'error'); return; }
+    const payload = Object.fromEntries(data.entries());
+    payload.subject = 'Personal enquiry - Jordan portfolio | ' + payload.service;
+    payload.replyto = String(payload.email || '').trim();
+    payload.name = String(payload.name || '').trim();
+    payload.message = String(payload.message || '').trim();
+    if (!payload.name || !payload.message || !payload.service) { show('Please complete all required fields.', 'error'); return; }
+    submit.disabled = true;
+    submit.textContent = 'Sending enquiry...';
+    show('Sending your message. Please wait.', 'pending');
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
+        signal: controller.signal
+      });
+      const result = await response.json();
+      if (!response.ok || result.success !== true) throw new Error('Email service did not accept the message');
+      form.reset();
+      show('Thank you! Your enquiry was sent to Jordan.', 'success');
+    } catch (_) {
+      show('Your enquiry could not be sent. Your details are still here. Please try again or email me directly.', 'error');
+    } finally {
+      clearTimeout(timeout);
+      submit.disabled = false;
+      submit.innerHTML = initial;
+    }
+  });
 })();
