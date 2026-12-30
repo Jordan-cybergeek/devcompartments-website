@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="ph-title ph-desc">
+  <title id="ph-title">Gallery placeholder for project 1</title>
+  <desc id="ph-desc">Placeholder image for Jordan's first past project. Replace assets/img/gallery-placeholder-01.svg with a real project image.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#10204a"/>
+      <stop offset="0.55" stop-color="#0a1226"/>
+      <stop offset="1" stop-color="#060b18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.3" r="0.62">
+      <stop offset="0" stop-color="#2f6bff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2f6bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.045">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <rect x="28" y="28" width="744" height="444" rx="22" fill="none" stroke="#6ea8ff" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="14 12"/>
+  <g fill="none" stroke="#7cc0ff" stroke-opacity="0.85" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="318" y="132" width="164" height="116" rx="16"/>
+    <circle cx="352" cy="164" r="11"/>
+    <path d="M340 232l38-40 30 30 22-22 44 44"/>
+  </g>
+  <g font-family="Inter, Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="322" font-size="30" font-weight="700" letter-spacing="5" fill="#e8f1ff">PROJECT 01</text>
+    <text x="400" y="366" font-size="22" font-weight="500" letter-spacing="1.2" fill="#93aed8">Add a project image</text>
+    <text x="400" y="404" font-size="16" font-weight="500" letter-spacing="1.2" fill="#6d86b0">assets/img/gallery-placeholder-01.svg</text>
+  </g>
+</svg>

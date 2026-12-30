@@ -1,0 +1,50 @@
+DEVCOMPARTMENTS — WELCOME EMAIL (NEW CLIENTS), PLAIN TEXT VERSION
+
+Hello {{ contact.FIRSTNAME }},
+
+Welcome to DevCompartments. Thank you for choosing us. We are glad to have you as a client.
+
+Our team will look after the design, build, hosting and care of your website, so you can focus on running your business. You do not need any technical skills. We handle the setup from start to finish.
+
+WHAT HAPPENS NEXT
+From idea to online in four simple steps:
+
+1. Tell us about your business
+   Send us a quick message. We talk through your goals and help you pick the right package.
+
+2. We design and build
+   Our team designs your website, structures the pages and prepares everything for your review.
+
+3. You review and approve
+   We refine the details until you are happy. There is no technical work for you to do.
+
+4. You go live and grow
+   We launch your website, connect your domain and look after hosting, updates and security.
+
+WHAT IS INCLUDED
+One monthly plan. Everything handled.
+- R0 upfront website development fee
+- Secure hosting, SSL, backups and security monitoring
+- Ongoing maintenance and content updates
+- Local support by WhatsApp, email and phone
+
+Website packages from R199/month, on a 12-month subscription agreement. Prices are in South African rand and include VAT.
+
+READY WHEN YOU ARE
+Explore our packages or see the kind of websites we build for South African businesses. When you are ready, reply to this email and we will take it from there.
+
+Explore packages: https://devcompartments.co.za/pricing.html
+See our work: https://devcompartments.co.za/work.html
+Contact our team: https://devcompartments.co.za/contact.html
+
+Talk soon,
+Jordan & Silvester
+Founders, DevCompartments
+
+Questions? Reply to this email or write to info@devcompartments.co.za.
+Johannesburg, Gauteng, South Africa · Mon – Fri, 08:00 – 17:00 (SAST)
+https://devcompartments.co.za/
+
+You received this email because you are a client of DevCompartments.
+Unsubscribe: {{ unsubscribe }}
+© 2026 DevCompartments. All rights reserved.

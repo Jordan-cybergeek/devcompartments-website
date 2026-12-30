@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="ph-title ph-desc">
+  <title id="ph-title">Photo placeholder for Jordan</title>
+  <desc id="ph-desc">Placeholder image for Jordan's profile photograph. Replace assets/img/jordan-placeholder.svg with a real portrait photo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#10204a"/>
+      <stop offset="0.55" stop-color="#0a1226"/>
+      <stop offset="1" stop-color="#060b18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.28" r="0.62">
+      <stop offset="0" stop-color="#2f6bff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2f6bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.045">
+    <path d="M0 125H800M0 250H800M0 375H800M0 500H800M0 625H800M0 750H800M0 875H800"/>
+    <path d="M100 0V1000M200 0V1000M300 0V1000M400 0V1000M500 0V1000M600 0V1000M700 0V1000"/>
+  </g>
+  <rect x="42" y="42" width="716" height="916" rx="30" fill="none" stroke="#6ea8ff" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="16 14"/>
+  <g fill="none" stroke="#7cc0ff" stroke-opacity="0.8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="400" cy="336" r="92"/>
+    <path d="M236 652c0-90 73-150 164-150s164 60 164 150"/>
+  </g>
+  <g font-family="Inter, Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="400" y="772" font-size="34" font-weight="700" letter-spacing="6" fill="#e8f1ff">PHOTO PLACEHOLDER</text>
+    <text x="400" y="818" font-size="24" font-weight="500" letter-spacing="1.5" fill="#93aed8">Jordan &#8212; add a portrait photo</text>
+    <text x="400" y="860" font-size="19" font-weight="500" letter-spacing="1.5" fill="#6d86b0">assets/img/jordan-placeholder.svg</text>
+  </g>
+</svg>
